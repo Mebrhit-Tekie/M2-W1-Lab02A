@@ -1,0 +1,27 @@
+data:
+  raw_path: "data/raw/Hospital_Inpatient_Discharges_(SPARCS_De-Identified)__2022_20260405.csv"
+  cleaned_path: "data/processed/cleaned_data.csv"
+  processed_path: "data/processed/features.csv"
+  outlier_lower: 0.01
+  outlier_upper: 0.99
+
+features:
+  numerical:
+    - "Length of Stay"
+    - "APR Severity of Illness Code"
+  categorical:
+    - "Age Group"
+    - "Gender"
+    - "Race"
+    - "Ethnicity"
+    - "Type of Admission"
+    - "Hospital Service Area"
+    - "Emergency Department Indicator"
+    - "APR Risk of Mortality"
+  target: "Total Charges"
+
+model:
+  type: "Ridge"
+  test_size: 0.2
+  random_state: 42
+  cv_folds: 5

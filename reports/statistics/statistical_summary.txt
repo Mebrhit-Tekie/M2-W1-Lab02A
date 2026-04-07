@@ -1,0 +1,130 @@
+====================================================
+          STATISTICAL EXPLORATORY DATA ANALYSIS
+====================================================
+
+1. ADVANCED SUMMARY STATISTICS (Target Variable)
+----------------------------------------------------
+Target Variable: Total Charges
+Count: 500,000
+Mean: $69,673.70
+Median: $42,093.57
+Std Dev: $81,732.17
+Skewness: 2.8995 (> 1 or < -1 indicates high skew)
+Kurtosis: 10.7002 (> 3 indicates heavy tails/outliers)
+
+Percentiles:
+   1th: $4,472.04
+   5th: $8,456.43
+  25th: $21,522.10
+  50th: $42,093.57
+  75th: $82,932.80
+  95th: $231,503.97
+  99th: $430,616.01
+
+2. CORRELATION & ASSOCIATION (Numerical Features vs Target)
+----------------------------------------------------
+Feature: Length of Stay
+  Pearson Correlation:  0.6118 (p-value: 0.00e+00)
+  Spearman Correlation: 0.6015 (p-value: 0.00e+00)
+
+Feature: Birth Weight
+  Pearson Correlation:  -0.3547 (p-value: 0.00e+00)
+  Spearman Correlation: -0.1712 (p-value: 1.87e-302)
+
+Feature: APR Severity of Illness Code
+  Pearson Correlation:  0.3840 (p-value: 0.00e+00)
+  Spearman Correlation: 0.4013 (p-value: 0.00e+00)
+
+3. CATEGORICAL CARDINALITY & RARE CLASSES
+----------------------------------------------------
+Feature: Age Group (5 unique categories)
+  Top 3 classes:
+    70 or Older: 149,857 (30.0%)
+    50 to 69: 136,215 (27.2%)
+    30 to 49: 99,543 (19.9%)
+
+Feature: Gender (3 unique categories)
+  Top 3 classes:
+    F: 274,457 (54.9%)
+    M: 225,488 (45.1%)
+    U: 55 (0.0%)
+  Rare classes (<1% frequency): 1 categories
+  -> Insight: Consider grouping these rare classes into an 'Other' bucket.
+
+Feature: Race (4 unique categories)
+  Top 3 classes:
+    White: 255,281 (51.1%)
+    Other Race: 142,008 (28.4%)
+    Black/African American: 96,094 (19.2%)
+
+Feature: Ethnicity (4 unique categories)
+  Top 3 classes:
+    Not Span/Hispanic: 353,316 (70.7%)
+    Spanish/Hispanic: 84,394 (16.9%)
+    Unknown: 60,879 (12.2%)
+  Rare classes (<1% frequency): 1 categories
+  -> Insight: Consider grouping these rare classes into an 'Other' bucket.
+
+Feature: Type of Admission (6 unique categories)
+  Top 3 classes:
+    Emergency: 335,411 (67.1%)
+    Elective: 83,773 (16.8%)
+    Newborn: 44,296 (8.9%)
+  Rare classes (<1% frequency): 2 categories
+  -> Insight: Consider grouping these rare classes into an 'Other' bucket.
+
+Feature: Hospital Service Area (9 unique categories)
+  Top 3 classes:
+    New York City: 249,298 (49.9%)
+    Long Island: 69,267 (13.9%)
+    Hudson Valley: 60,651 (12.1%)
+  Rare classes (<1% frequency): 1 categories
+  -> Insight: Consider grouping these rare classes into an 'Other' bucket.
+
+Feature: Emergency Department Indicator (2 unique categories)
+  Top 3 classes:
+    Y: 319,511 (63.9%)
+    N: 180,489 (36.1%)
+
+Feature: APR Risk of Mortality (5 unique categories)
+  Top 3 classes:
+    Minor: 243,180 (48.6%)
+    Moderate: 104,879 (21.0%)
+    Major: 96,355 (19.3%)
+  Rare classes (<1% frequency): 1 categories
+  -> Insight: Consider grouping these rare classes into an 'Other' bucket.
+
+4. MISSINGNESS ANALYSIS
+----------------------------------------------------
+Feature: Birth Weight
+  Missing: 453,566 (90.71%)
+Feature: Payment Typology 3
+  Missing: 425,632 (85.13%)
+Feature: Payment Typology 2
+  Missing: 263,075 (52.62%)
+Feature: CCSR Procedure Code
+  Missing: 128,458 (25.69%)
+Feature: CCSR Procedure Description
+  Missing: 128,458 (25.69%)
+Feature: Zip Code - 3 digits
+  Missing: 9,710 (1.94%)
+Feature: Operating Certificate Number
+  Missing: 1,609 (0.32%)
+Feature: Hospital Service Area
+  Missing: 1,235 (0.25%)
+Feature: Hospital County
+  Missing: 1,235 (0.25%)
+Feature: Permanent Facility Id
+  Missing: 1,235 (0.25%)
+Feature: APR Severity of Illness Description
+  Missing: 170 (0.03%)
+
+5. MUTUAL INFORMATION (Feature Importance)
+----------------------------------------------------
+Measures both linear and non-linear dependencies between features and target.
+  Length of Stay: 0.6239
+  APR Severity of Illness Code: 0.1177
+  Birth Weight: 0.1036
+
+====================================================
+End of Statistical Report

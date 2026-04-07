@@ -1,0 +1,7 @@
+.venv/
+data/raw/*.csv
+data/processed/*.csv
+models/pipeline.pkl
+models/test_predictions.csv
+__pycache__/
+*.pyc
